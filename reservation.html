@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>예약 및 오시는 길 | 단아연한의원</title>
+    <meta name="description" content="단아연한의원 진료 예약 안내 및 찾아오시는 길 안내입니다.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="단아연한의원" class="header-logo">
+            </a>
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="about.html" class="nav-link">한의원 소개</a></li>
+                    <li><a href="treatments.html" class="nav-link">진료과목</a></li>
+                    <li><a href="philosophy.html" class="nav-link">웰니스 철학</a></li>
+                    <li><a href="reviews.html" class="nav-link">생생 후기</a></li>
+                    <li><a href="reservation.html" class="nav-link">예약 및 오시는 길</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <a href="reservation.html" class="btn btn-primary nav-btn">예약하기</a>
+                <button class="mobile-menu-btn" aria-label="메뉴 열기">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="subpage-main">
+        <!-- Reservation & Location Section -->
+        <section id="reservation" class="section connect fade-in-section">
+            <div class="container">
+                <div class="section-header text-center" style="margin-bottom: 60px;">
+                    <span class="section-eyebrow">Contact & Visit</span>
+                    <h2 class="section-title">예약 및 오시는 길</h2>
+                </div>
+                
+                <div class="connect-grid">
+                    <!-- Reservation Box -->
+                    <div class="connect-box reservation-box">
+                        <span class="box-eyebrow">Reservation</span>
+                        <h3 class="box-title">진료 예약 및 상담</h3>
+                        <p class="box-desc">단아연한의원은 꼼꼼한 진료를 위해 우선예약제로 운영됩니다. 원하시는 시간을 선택해 주세요.</p>
+                        
+                        <div class="contact-methods">
+                            <a href="https://map.naver.com/p/entry/place/1324563374" target="_blank" class="contact-method">
+                                <span class="method-icon"><i class="fas fa-calendar-check"></i></span>
+                                <div class="method-text">
+                                    <strong>네이버 예약</strong>
+                                    <span>빠르고 간편한 온라인 예약</span>
+                                </div>
+                                <i class="fas fa-chevron-right method-arrow"></i>
+                            </a>
+                            
+                            <a href="tel:02-6326-1075" class="contact-method">
+                                <span class="method-icon"><i class="fas fa-phone-alt"></i></span>
+                                <div class="method-text">
+                                    <strong>전화 상담</strong>
+                                    <span>02-6326-1075</span>
+                                </div>
+                                <i class="fas fa-chevron-right method-arrow"></i>
+                            </a>
+
+                            <a href="#" class="contact-method kakao">
+                                <span class="method-icon"><i class="fas fa-comment-dots"></i></span>
+                                <div class="method-text">
+                                    <strong>카카오톡 상담</strong>
+                                    <span>@단아연한의원</span>
+                                </div>
+                                <i class="fas fa-chevron-right method-arrow"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Location Box -->
+                    <div id="location" class="connect-box location-box">
+                        <span class="box-eyebrow">Location</span>
+                        <h3 class="box-title">오시는 길</h3>
+                        
+                        <div class="map-wrapper" style="width: 100%; height: 350px; border-radius: 12px; overflow: hidden; margin-bottom: 24px; box-shadow: 0 4px 12px rgba(0,0,0,0.05);">
+                            <iframe src="https://maps.google.com/maps?q=서울특별시%20광진구%20아차산로%20235&t=&z=16&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" frameborder="0" style="border:0;" allowfullscreen="" aria-hidden="false" tabindex="0" title="단아연한의원 위치 지도"></iframe>
+                        </div>
+                        
+                        <div class="location-details">
+                            <div class="detail-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <strong>주소</strong>
+                                    <p>서울특별시 광진구 아차산로 235, 4층 단아연한의원</p>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-subway"></i>
+                                <div>
+                                    <strong>대중교통</strong>
+                                    <p>지하철 2호선, 7호선 건대입구역 1번 출구 도보 3분</p>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-parking"></i>
+                                <div>
+                                    <strong>주차 안내</strong>
+                                    <p>도보 1분거리 가나주차장 (주차 1시간 30분까지 제공)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="logo footer-logo">
+                    <img src="images/logo.png" alt="단아연한의원" class="footer-logo-img">
+                </a>
+                <p class="footer-desc">프리미엄 웰니스 클리닉, 단아연한의원.<br>건강한 아름다움을 약속합니다.</p>
+            </div>
+            <div class="footer-info">
+                <div class="info-group">
+                    <h4>진료시간</h4>
+                    <p>평일: 08:00 - 20:30 (점심시간 1시~2시)</p>
+                    <p>토일공휴일: 08:00 - 15:00 (점심시간 없음)</p>
+                </div>
+                <div class="info-group">
+                    <h4>고객센터</h4>
+                    <p class="phone">02-6326-1075</p>
+                    <p>카카오톡: @단아연한의원</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Danayeon Clinic. All Rights Reserved.</p>
+                <div class="footer-links">
+                    <a href="#">이용약관</a>
+                    <a href="#">개인정보처리방침</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
